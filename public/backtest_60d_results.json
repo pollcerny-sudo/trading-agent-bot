@@ -2,92 +2,71 @@
   "A": {
     "equity_curve": [
       10000,
-      9589.81,
-      9651.23,
-      9882.17,
-      10028.99,
-      9274.83,
-      10087.51,
-      10402.67,
-      10120.5,
-      10201.5,
-      9590.86,
-      10883.48,
-      10613.06,
-      10499.95,
-      10635.54,
-      10526.95,
-      10522.88,
-      10765.58,
-      10671.83,
-      10476.56,
-      10324.53,
-      10026.09,
-      9941.71,
-      10000.44,
-      9909.69,
-      9928.42,
-      9943.58,
-      10140.26,
-      10669.43,
-      11288.04,
-      10911.24,
-      11027.96,
-      10984.59,
-      11413.5,
-      11681.34,
-      11376.24,
-      11131.43,
-      11016.77,
-      11325.42,
-      10883.77,
-      11013.22,
-      10806.14,
-      10784.78,
-      10801.76,
-      10305.14,
-      10080.48,
-      9868.89,
-      9932.59,
-      10026.74,
-      9912.33,
-      9624.34,
-      9672.76,
-      9848.76,
-      9731.8,
-      9728.54,
-      9169.74,
-      9379.64,
-      9212.14,
-      9264.69,
-      9832.31,
-      9392.2
+      10061.41,
+      10292.36,
+      10439.18,
+      9685.02,
+      10497.7,
+      10812.86,
+      10424.96,
+      10505.96,
+      9895.32,
+      11187.94,
+      10917.67,
+      10804.79,
+      10940.38,
+      10831.78,
+      10827.71,
+      11070.42,
+      10976.67,
+      10781.39,
+      10629.36,
+      10330.92,
+      10246.54,
+      10305.27,
+      10214.52,
+      10233.26,
+      10248.41,
+      10445.1,
+      10974.26,
+      11592.87,
+      11216.07,
+      11332.79,
+      11289.43,
+      11718.34,
+      11986.18,
+      11681.08,
+      11436.26,
+      11321.6,
+      11568.82,
+      11270.82,
+      11206.69,
+      10999.61,
+      10978.25,
+      10934.67,
+      10559.25,
+      10532.88,
+      10231.35,
+      10271.83,
+      10365.97,
+      10262.86,
+      10074.87,
+      10221.64,
+      10297.29,
+      10180.33,
+      10177.07,
+      9618.27,
+      9828.17,
+      9660.67,
+      9713.22,
+      10280.84,
+      9840.73,
+      10428.1
     ],
-    "num_trades": 179,
-    "total_profit": -607.8,
-    "max_drawdown": 21.5,
+    "num_trades": 180,
+    "total_profit": 428.1,
+    "max_drawdown": 19.76,
     "trades": [
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "EQNR",
-        "side": "Long",
-        "profit": -191.19,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "SU",
-        "side": "Long",
-        "profit": -122.27,
-        "hit_sl": true
-      },
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "PBR",
-        "side": "Long",
-        "profit": -96.73,
-        "hit_sl": true
-      },
       {
         "date": "2026-09-15 00:00:00",
         "ticker": "AAPL",
@@ -202,17 +181,17 @@
       },
       {
         "date": "2026-09-22 00:00:00",
-        "ticker": "MFC",
-        "side": "Long",
-        "profit": -97.03,
-        "hit_sl": true
-      },
-      {
-        "date": "2026-09-22 00:00:00",
         "ticker": "ARM",
         "side": "Long",
         "profit": 425.49,
         "hit_sl": false
+      },
+      {
+        "date": "2026-09-22 00:00:00",
+        "ticker": "MFC",
+        "side": "Long",
+        "profit": -97.03,
+        "hit_sl": true
       },
       {
         "date": "2026-09-23 00:00:00",
@@ -230,10 +209,10 @@
       },
       {
         "date": "2026-09-23 00:00:00",
-        "ticker": "MFC",
+        "ticker": "RBLX",
         "side": "Long",
-        "profit": -65.61,
-        "hit_sl": false
+        "profit": -171.34,
+        "hit_sl": true
       },
       {
         "date": "2026-09-24 00:00:00",
@@ -316,7 +295,7 @@
         "date": "2026-09-29 00:00:00",
         "ticker": "ROST",
         "side": "Long",
-        "profit": -69.62,
+        "profit": -69.47,
         "hit_sl": false
       },
       {
@@ -330,7 +309,7 @@
         "date": "2026-09-30 00:00:00",
         "ticker": "ROST",
         "side": "Long",
-        "profit": -100.7,
+        "profit": -100.48,
         "hit_sl": false
       },
       {
@@ -538,16 +517,16 @@
       },
       {
         "date": "2026-10-14 00:00:00",
-        "ticker": "MO",
+        "ticker": "AMT",
         "side": "Long",
-        "profit": 102.88,
+        "profit": 62.96,
         "hit_sl": false
       },
       {
         "date": "2026-10-14 00:00:00",
-        "ticker": "AMT",
+        "ticker": "MO",
         "side": "Long",
-        "profit": 62.96,
+        "profit": 102.88,
         "hit_sl": false
       },
       {
@@ -594,17 +573,17 @@
       },
       {
         "date": "2026-10-19 00:00:00",
-        "ticker": "ISRG",
-        "side": "Long",
-        "profit": 98.97,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-10-19 00:00:00",
         "ticker": "RBLX",
         "side": "Long",
         "profit": -187.83,
         "hit_sl": true
+      },
+      {
+        "date": "2026-10-19 00:00:00",
+        "ticker": "ISRG",
+        "side": "Long",
+        "profit": 98.97,
+        "hit_sl": false
       },
       {
         "date": "2026-10-19 00:00:00",
@@ -685,16 +664,16 @@
       },
       {
         "date": "2026-10-23 00:00:00",
-        "ticker": "CARR",
+        "ticker": "RBLX",
         "side": "Long",
-        "profit": -94.5,
+        "profit": -167.86,
         "hit_sl": true
       },
       {
         "date": "2026-10-23 00:00:00",
-        "ticker": "RBLX",
+        "ticker": "CARR",
         "side": "Long",
-        "profit": -167.86,
+        "profit": -94.5,
         "hit_sl": true
       },
       {
@@ -846,13 +825,6 @@
       },
       {
         "date": "2026-11-04 00:00:00",
-        "ticker": "MGCLY",
-        "side": "Long",
-        "profit": 18.55,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-04 00:00:00",
         "ticker": "NGG",
         "side": "Long",
         "profit": 48.45,
@@ -866,11 +838,18 @@
         "hit_sl": false
       },
       {
-        "date": "2026-11-05 00:00:00",
+        "date": "2026-11-04 00:00:00",
+        "ticker": "AXP",
+        "side": "Long",
+        "profit": -42.89,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-04 00:00:00",
         "ticker": "MGCLY",
         "side": "Long",
-        "profit": -125.11,
-        "hit_sl": true
+        "profit": 18.55,
+        "hit_sl": false
       },
       {
         "date": "2026-11-05 00:00:00",
@@ -887,6 +866,13 @@
         "hit_sl": true
       },
       {
+        "date": "2026-11-05 00:00:00",
+        "ticker": "MGCLY",
+        "side": "Long",
+        "profit": -125.11,
+        "hit_sl": true
+      },
+      {
         "date": "2026-11-06 00:00:00",
         "ticker": "AAPL",
         "side": "Long",
@@ -898,13 +884,6 @@
         "ticker": "TD",
         "side": "Long",
         "profit": -42.5,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-06 00:00:00",
-        "ticker": "CM",
-        "side": "Long",
-        "profit": 68.47,
         "hit_sl": false
       },
       {
@@ -951,13 +930,6 @@
       },
       {
         "date": "2026-11-11 00:00:00",
-        "ticker": "MGCLY",
-        "side": "Long",
-        "profit": 60.88,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-11 00:00:00",
         "ticker": "SPG",
         "side": "Long",
         "profit": 67.72,
@@ -968,6 +940,20 @@
         "ticker": "RCL",
         "side": "Long",
         "profit": -111.62,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-11 00:00:00",
+        "ticker": "XYZ",
+        "side": "Long",
+        "profit": 0.32,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-11 00:00:00",
+        "ticker": "MGCLY",
+        "side": "Long",
+        "profit": 60.88,
         "hit_sl": false
       },
       {
@@ -985,20 +971,6 @@
         "hit_sl": false
       },
       {
-        "date": "2026-11-12 00:00:00",
-        "ticker": "CFRUY",
-        "side": "Long",
-        "profit": -60.31,
-        "hit_sl": true
-      },
-      {
-        "date": "2026-11-13 00:00:00",
-        "ticker": "MGCLY",
-        "side": "Long",
-        "profit": -118.75,
-        "hit_sl": true
-      },
-      {
         "date": "2026-11-13 00:00:00",
         "ticker": "AAPL",
         "side": "Long",
@@ -1013,11 +985,18 @@
         "hit_sl": false
       },
       {
-        "date": "2026-11-16 00:00:00",
+        "date": "2026-11-13 00:00:00",
+        "ticker": "LLY",
+        "side": "Long",
+        "profit": 79.54,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-13 00:00:00",
         "ticker": "MGCLY",
         "side": "Long",
-        "profit": -28.81,
-        "hit_sl": false
+        "profit": -118.75,
+        "hit_sl": true
       },
       {
         "date": "2026-11-16 00:00:00",
@@ -1034,6 +1013,13 @@
         "hit_sl": false
       },
       {
+        "date": "2026-11-16 00:00:00",
+        "ticker": "MGCLY",
+        "side": "Long",
+        "profit": -28.81,
+        "hit_sl": false
+      },
+      {
         "date": "2026-11-17 00:00:00",
         "ticker": "LLY",
         "side": "Long",
@@ -1045,13 +1031,6 @@
         "ticker": "TRP",
         "side": "Long",
         "profit": 74.44,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-17 00:00:00",
-        "ticker": "COST",
-        "side": "Long",
-        "profit": -5.59,
         "hit_sl": false
       },
       {
@@ -1077,13 +1056,6 @@
       },
       {
         "date": "2026-11-19 00:00:00",
-        "ticker": "MGCLY",
-        "side": "Long",
-        "profit": -13.3,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-19 00:00:00",
         "ticker": "IBN",
         "side": "Long",
         "profit": -4.86,
@@ -1094,6 +1066,20 @@
         "ticker": "HDB",
         "side": "Long",
         "profit": -96.25,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-19 00:00:00",
+        "ticker": "PTCAY",
+        "side": "Long",
+        "profit": -2.0,
+        "hit_sl": true
+      },
+      {
+        "date": "2026-11-19 00:00:00",
+        "ticker": "MGCLY",
+        "side": "Long",
+        "profit": -13.3,
         "hit_sl": false
       },
       {
@@ -1111,20 +1097,6 @@
         "hit_sl": true
       },
       {
-        "date": "2026-11-20 00:00:00",
-        "ticker": "SO",
-        "side": "Long",
-        "profit": -113.3,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-23 00:00:00",
-        "ticker": "MGCLY",
-        "side": "Long",
-        "profit": -100.35,
-        "hit_sl": true
-      },
-      {
         "date": "2026-11-23 00:00:00",
         "ticker": "PDD",
         "side": "Long",
@@ -1137,6 +1109,20 @@
         "side": "Long",
         "profit": 255.21,
         "hit_sl": false
+      },
+      {
+        "date": "2026-11-23 00:00:00",
+        "ticker": "PTCAY",
+        "side": "Long",
+        "profit": -2.0,
+        "hit_sl": true
+      },
+      {
+        "date": "2026-11-23 00:00:00",
+        "ticker": "MGCLY",
+        "side": "Long",
+        "profit": -100.35,
+        "hit_sl": true
       },
       {
         "date": "2026-11-24 00:00:00",
@@ -1319,98 +1305,98 @@
         "side": "Long",
         "profit": -172.16,
         "hit_sl": false
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "ticker": "TAK",
+        "side": "Long",
+        "profit": 46.95,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "ticker": "AMGN",
+        "side": "Long",
+        "profit": 24.2,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "ticker": "RBLX",
+        "side": "Long",
+        "profit": 516.21,
+        "hit_sl": false
       }
     ]
   },
   "B": {
     "equity_curve": [
       10000,
-      9986.04,
-      9872.23,
-      10297.34,
-      10416.05,
-      10202.68,
-      10216.52,
-      10095.4,
-      9823.13,
-      9747.01,
-      9584.57,
-      9730.46,
-      9885.63,
-      10409.49,
-      10385.15,
-      10396.63,
-      10370.79,
-      9657.9,
-      9928.66,
-      10305.83,
-      10618.44,
-      10679.32,
-      10473.01,
-      10305.89,
-      10308.04,
-      11023.47,
-      11045.22,
-      10870.17,
-      11188.4,
-      10986.97,
-      11047.11,
-      11016.78,
-      11202.76,
-      11414.06,
-      11471.34,
-      11352.48,
-      10750.07,
-      10656.3,
-      10974.28,
-      10002.13,
-      10439.28,
-      10069.15,
-      10283.88,
-      9900.96,
-      9366.83,
-      8702.63,
-      9200.17,
-      9361.07,
-      9530.08,
-      9486.23,
-      9300.39,
-      9134.82,
-      9282.06,
-      8041.13,
-      7875.05,
-      7672.73,
-      7568.18,
-      7566.24,
-      7764.32,
-      7774.56,
-      7761.83
+      9886.19,
+      10311.3,
+      10430.01,
+      10216.64,
+      10295.3,
+      10174.18,
+      9849.45,
+      9885.97,
+      9723.53,
+      9869.42,
+      9948.0,
+      10301.76,
+      10277.42,
+      10118.25,
+      10131.08,
+      9418.19,
+      9688.94,
+      10066.11,
+      10378.73,
+      10439.6,
+      10233.29,
+      10066.17,
+      10068.32,
+      10783.76,
+      10805.5,
+      10630.46,
+      10986.9,
+      10717.33,
+      11060.56,
+      11030.23,
+      11216.21,
+      11427.51,
+      11484.79,
+      11371.52,
+      11483.18,
+      11389.41,
+      11702.97,
+      10876.0,
+      11313.16,
+      10943.02,
+      10919.95,
+      10691.56,
+      10307.92,
+      9643.71,
+      10141.25,
+      10302.16,
+      10471.17,
+      10427.32,
+      10241.47,
+      10075.9,
+      10223.14,
+      8982.21,
+      8816.13,
+      8613.81,
+      8509.26,
+      8507.32,
+      8705.4,
+      8715.64,
+      8702.92,
+      9511.93
     ],
     "num_trades": 178,
-    "total_profit": -2238.17,
-    "max_drawdown": 34.04,
+    "total_profit": -488.07,
+    "max_drawdown": 27.31,
     "trades": [
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "CFRUY",
-        "side": "Long",
-        "profit": 69.22,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "AAPL",
-        "side": "Long",
-        "profit": -51.55,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "BTI",
-        "side": "Short",
-        "profit": -31.62,
-        "hit_sl": false
-      },
       {
         "date": "2026-09-15 00:00:00",
         "ticker": "RELX",
@@ -1504,16 +1490,16 @@
       },
       {
         "date": "2026-09-21 00:00:00",
-        "ticker": "MGCLY",
-        "side": "Long",
-        "profit": 6.22,
+        "ticker": "TMUS",
+        "side": "Short",
+        "profit": 72.48,
         "hit_sl": false
       },
       {
         "date": "2026-09-21 00:00:00",
-        "ticker": "TMUS",
-        "side": "Short",
-        "profit": 72.48,
+        "ticker": "TMO",
+        "side": "Long",
+        "profit": 71.05,
         "hit_sl": false
       },
       {
@@ -1538,10 +1524,10 @@
         "hit_sl": false
       },
       {
-        "date": "2026-09-23 00:00:00",
+        "date": "2026-09-22 00:00:00",
         "ticker": "MGCLY",
         "side": "Long",
-        "profit": -14.27,
+        "profit": -66.74,
         "hit_sl": false
       },
       {
@@ -1566,17 +1552,17 @@
         "hit_sl": false
       },
       {
-        "date": "2026-09-24 00:00:00",
-        "ticker": "PM",
+        "date": "2026-09-23 00:00:00",
+        "ticker": "MGCLY",
         "side": "Long",
-        "profit": -48.92,
+        "profit": -14.27,
         "hit_sl": false
       },
       {
         "date": "2026-09-24 00:00:00",
-        "ticker": "CSCO",
-        "side": "Short",
-        "profit": -126.92,
+        "ticker": "PM",
+        "side": "Long",
+        "profit": -48.92,
         "hit_sl": false
       },
       {
@@ -1623,13 +1609,6 @@
       },
       {
         "date": "2026-09-29 00:00:00",
-        "ticker": "MGCLY",
-        "side": "Short",
-        "profit": -2.0,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-09-29 00:00:00",
         "ticker": "COST",
         "side": "Long",
         "profit": 81.23,
@@ -1643,6 +1622,13 @@
         "hit_sl": false
       },
       {
+        "date": "2026-09-29 00:00:00",
+        "ticker": "MSFT",
+        "side": "Long",
+        "profit": -78.59,
+        "hit_sl": true
+      },
+      {
         "date": "2026-09-30 00:00:00",
         "ticker": "BX",
         "side": "Short",
@@ -1650,17 +1636,17 @@
         "hit_sl": false
       },
       {
-        "date": "2026-09-30 00:00:00",
-        "ticker": "KKR",
+        "date": "2026-09-29 00:00:00",
+        "ticker": "MGCLY",
         "side": "Short",
-        "profit": 191.27,
+        "profit": -2.0,
         "hit_sl": false
       },
       {
         "date": "2026-09-30 00:00:00",
-        "ticker": "CB",
+        "ticker": "KKR",
         "side": "Short",
-        "profit": 168.1,
+        "profit": 191.27,
         "hit_sl": false
       },
       {
@@ -1686,13 +1672,6 @@
       },
       {
         "date": "2026-10-02 00:00:00",
-        "ticker": "MGCLY",
-        "side": "Short",
-        "profit": 41.1,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-10-02 00:00:00",
         "ticker": "BRK-B",
         "side": "Short",
         "profit": -50.45,
@@ -1706,10 +1685,24 @@
         "hit_sl": false
       },
       {
+        "date": "2026-10-02 00:00:00",
+        "ticker": "APO",
+        "side": "Short",
+        "profit": -129.56,
+        "hit_sl": true
+      },
+      {
         "date": "2026-10-05 00:00:00",
         "ticker": "MUFG",
         "side": "Long",
         "profit": 19.8,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-10-02 00:00:00",
+        "ticker": "MGCLY",
+        "side": "Short",
+        "profit": 41.1,
         "hit_sl": false
       },
       {
@@ -1718,13 +1711,6 @@
         "side": "Short",
         "profit": -48.07,
         "hit_sl": true
-      },
-      {
-        "date": "2026-10-05 00:00:00",
-        "ticker": "KKR",
-        "side": "Short",
-        "profit": 2.43,
-        "hit_sl": false
       },
       {
         "date": "2026-10-06 00:00:00",
@@ -1966,23 +1952,23 @@
       },
       {
         "date": "2026-10-21 00:00:00",
-        "ticker": "MGCLY",
-        "side": "Short",
-        "profit": -40.87,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-10-21 00:00:00",
         "ticker": "FTNT",
         "side": "Long",
         "profit": 464.8,
         "hit_sl": false
       },
       {
-        "date": "2026-10-22 00:00:00",
+        "date": "2026-10-21 00:00:00",
+        "ticker": "CME",
+        "side": "Short",
+        "profit": -2.66,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-10-21 00:00:00",
         "ticker": "MGCLY",
-        "side": "Long",
-        "profit": 27.26,
+        "side": "Short",
+        "profit": -40.87,
         "hit_sl": false
       },
       {
@@ -2014,10 +2000,10 @@
         "hit_sl": false
       },
       {
-        "date": "2026-10-23 00:00:00",
+        "date": "2026-10-22 00:00:00",
         "ticker": "MGCLY",
         "side": "Long",
-        "profit": -255.83,
+        "profit": 27.26,
         "hit_sl": false
       },
       {
@@ -2113,16 +2099,16 @@
       },
       {
         "date": "2026-10-30 00:00:00",
-        "ticker": "MGCLY",
+        "ticker": "CFRUY",
         "side": "Long",
-        "profit": 6.15,
+        "profit": 7.96,
         "hit_sl": false
       },
       {
         "date": "2026-10-30 00:00:00",
-        "ticker": "CFRUY",
+        "ticker": "UL",
         "side": "Long",
-        "profit": 7.96,
+        "profit": 11.75,
         "hit_sl": false
       },
       {
@@ -2140,10 +2126,10 @@
         "hit_sl": false
       },
       {
-        "date": "2026-11-02 00:00:00",
-        "ticker": "FTNT",
+        "date": "2026-10-30 00:00:00",
+        "ticker": "MGCLY",
         "side": "Long",
-        "profit": -707.91,
+        "profit": 6.15,
         "hit_sl": false
       },
       {
@@ -2182,10 +2168,10 @@
         "hit_sl": false
       },
       {
-        "date": "2026-11-04 00:00:00",
+        "date": "2026-11-03 00:00:00",
         "ticker": "MGCLY",
         "side": "Long",
-        "profit": 18.55,
+        "profit": 14.13,
         "hit_sl": false
       },
       {
@@ -2196,10 +2182,10 @@
         "hit_sl": false
       },
       {
-        "date": "2026-11-05 00:00:00",
+        "date": "2026-11-04 00:00:00",
         "ticker": "MGCLY",
         "side": "Long",
-        "profit": -126.64,
+        "profit": 18.55,
         "hit_sl": false
       },
       {
@@ -2253,13 +2239,6 @@
       },
       {
         "date": "2026-11-10 00:00:00",
-        "ticker": "MGCLY",
-        "side": "Long",
-        "profit": 89.65,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-10 00:00:00",
         "ticker": "AMD",
         "side": "Long",
         "profit": 233.79,
@@ -2273,10 +2252,17 @@
         "hit_sl": true
       },
       {
-        "date": "2026-11-11 00:00:00",
+        "date": "2026-11-10 00:00:00",
+        "ticker": "APP",
+        "side": "Long",
+        "profit": -148.15,
+        "hit_sl": true
+      },
+      {
+        "date": "2026-11-10 00:00:00",
         "ticker": "MGCLY",
-        "side": "Short",
-        "profit": -64.88,
+        "side": "Long",
+        "profit": 89.65,
         "hit_sl": false
       },
       {
@@ -2294,6 +2280,13 @@
         "hit_sl": true
       },
       {
+        "date": "2026-11-11 00:00:00",
+        "ticker": "MGCLY",
+        "side": "Short",
+        "profit": -64.88,
+        "hit_sl": false
+      },
+      {
         "date": "2026-11-12 00:00:00",
         "ticker": "AMD",
         "side": "Long",
@@ -2305,13 +2298,6 @@
         "ticker": "TDG",
         "side": "Long",
         "profit": -113.04,
-        "hit_sl": true
-      },
-      {
-        "date": "2026-11-12 00:00:00",
-        "ticker": "SE",
-        "side": "Short",
-        "profit": -215.36,
         "hit_sl": true
       },
       {
@@ -2635,98 +2621,98 @@
         "side": "Long",
         "profit": -146.1,
         "hit_sl": true
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "ticker": "RELX",
+        "side": "Long",
+        "profit": 122.55,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "ticker": "IBM",
+        "side": "Short",
+        "profit": -162.98,
+        "hit_sl": true
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "ticker": "FTNT",
+        "side": "Long",
+        "profit": 849.44,
+        "hit_sl": false
       }
     ]
   },
   "V": {
     "equity_curve": [
       10000,
-      10027.55,
-      9852.46,
-      9526.31,
-      9415.47,
-      8902.34,
-      9257.04,
-      9157.25,
-      9179.78,
-      9483.91,
-      9246.17,
-      9721.69,
-      9577.79,
-      9342.09,
-      8556.15,
-      8476.78,
-      9022.27,
-      8723.73,
-      8087.79,
-      7904.54,
-      8587.45,
-      8700.1,
-      8894.91,
-      8854.05,
-      9064.01,
-      8649.39,
-      8720.18,
-      8958.35,
-      8897.32,
-      9109.33,
-      9417.08,
-      9732.16,
-      10032.57,
-      12989.85,
-      13614.91,
-      13241.0,
-      13086.99,
-      13004.83,
-      13297.43,
-      13061.71,
-      12895.42,
-      13232.46,
-      13602.28,
-      13323.52,
-      13160.26,
-      12957.6,
-      12604.44,
-      12325.83,
-      12190.66,
-      11737.19,
-      11041.58,
-      11252.95,
-      11571.03,
-      11750.83,
-      11645.27,
-      11019.87,
-      11025.54,
-      11418.9,
-      11850.86,
-      11675.49,
-      11383.27
+      9828.59,
+      9502.44,
+      9391.6,
+      8878.47,
+      9233.17,
+      9133.38,
+      9155.92,
+      9460.04,
+      8964.15,
+      9126.31,
+      8673.36,
+      8943.09,
+      8157.15,
+      8077.78,
+      8623.27,
+      8324.73,
+      7688.79,
+      7505.54,
+      8188.45,
+      8301.09,
+      8495.91,
+      8455.05,
+      8665.01,
+      8250.39,
+      8321.18,
+      8559.35,
+      8498.32,
+      8710.33,
+      9018.08,
+      9333.16,
+      9633.57,
+      12590.85,
+      13611.76,
+      13312.86,
+      13286.68,
+      12984.57,
+      13160.66,
+      12925.55,
+      13033.59,
+      13110.07,
+      13296.41,
+      13017.65,
+      12854.39,
+      12922.73,
+      12897.05,
+      12630.07,
+      12434.22,
+      11980.75,
+      11285.14,
+      10884.59,
+      11187.55,
+      11367.27,
+      11261.71,
+      10636.31,
+      10641.98,
+      12402.11,
+      12879.46,
+      12837.7,
+      13008.9,
+      12770.51
     ],
     "num_trades": 180,
-    "total_profit": 1383.27,
-    "max_drawdown": 21.17,
+    "total_profit": 2770.51,
+    "max_drawdown": 24.94,
     "trades": [
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "EDPFY",
-        "side": "Long",
-        "profit": -22.57,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "CIB",
-        "side": "Long",
-        "profit": 85.63,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "OMVKY",
-        "side": "Long",
-        "profit": -35.51,
-        "hit_sl": true
-      },
       {
         "date": "2026-09-15 00:00:00",
         "ticker": "EDPFY",
@@ -2743,9 +2729,9 @@
       },
       {
         "date": "2026-09-15 00:00:00",
-        "ticker": "NOK",
+        "ticker": "YAHOY",
         "side": "Long",
-        "profit": 8.17,
+        "profit": 11.85,
         "hit_sl": false
       },
       {
@@ -2897,13 +2883,6 @@
       },
       {
         "date": "2026-09-25 00:00:00",
-        "ticker": "NPXYY",
-        "side": "Long",
-        "profit": -135.67,
-        "hit_sl": true
-      },
-      {
-        "date": "2026-09-25 00:00:00",
         "ticker": "GMAB",
         "side": "Long",
         "profit": 103.82,
@@ -2914,6 +2893,20 @@
         "ticker": "RBRK",
         "side": "Long",
         "profit": -205.88,
+        "hit_sl": true
+      },
+      {
+        "date": "2026-09-25 00:00:00",
+        "ticker": "CLS",
+        "side": "Long",
+        "profit": -393.82,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-09-25 00:00:00",
+        "ticker": "NPXYY",
+        "side": "Long",
+        "profit": -135.67,
         "hit_sl": true
       },
       {
@@ -2931,20 +2924,6 @@
         "hit_sl": false
       },
       {
-        "date": "2026-09-28 00:00:00",
-        "ticker": "TEM",
-        "side": "Long",
-        "profit": 177.69,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-09-29 00:00:00",
-        "ticker": "NPXYY",
-        "side": "Long",
-        "profit": 418.29,
-        "hit_sl": false
-      },
-      {
         "date": "2026-09-29 00:00:00",
         "ticker": "TEM",
         "side": "Long",
@@ -2959,6 +2938,20 @@
         "hit_sl": true
       },
       {
+        "date": "2026-09-29 00:00:00",
+        "ticker": "CLS",
+        "side": "Long",
+        "profit": 109.24,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-09-29 00:00:00",
+        "ticker": "NPXYY",
+        "side": "Long",
+        "profit": 418.29,
+        "hit_sl": false
+      },
+      {
         "date": "2026-09-30 00:00:00",
         "ticker": "GMAB",
         "side": "Long",
@@ -2970,13 +2963,6 @@
         "ticker": "TEM",
         "side": "Long",
         "profit": -134.0,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-09-30 00:00:00",
-        "ticker": "WAT",
-        "side": "Long",
-        "profit": -87.14,
         "hit_sl": false
       },
       {
@@ -3317,16 +3303,16 @@
       },
       {
         "date": "2026-10-23 00:00:00",
-        "ticker": "ICLR",
+        "ticker": "MORN",
         "side": "Long",
-        "profit": 53.08,
+        "profit": 137.05,
         "hit_sl": false
       },
       {
         "date": "2026-10-23 00:00:00",
-        "ticker": "MORN",
+        "ticker": "ICLR",
         "side": "Long",
-        "profit": 137.05,
+        "profit": 53.08,
         "hit_sl": false
       },
       {
@@ -3408,23 +3394,16 @@
       },
       {
         "date": "2026-10-29 00:00:00",
-        "ticker": "BZLFY",
-        "side": "Long",
-        "profit": -12.46,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-10-29 00:00:00",
         "ticker": "MORN",
         "side": "Long",
         "profit": 198.7,
         "hit_sl": false
       },
       {
-        "date": "2026-10-30 00:00:00",
-        "ticker": "ARNNY",
+        "date": "2026-10-29 00:00:00",
+        "ticker": "RBRK",
         "side": "Long",
-        "profit": -41.95,
+        "profit": 383.39,
         "hit_sl": false
       },
       {
@@ -3436,9 +3415,37 @@
       },
       {
         "date": "2026-10-30 00:00:00",
+        "ticker": "RDEIY",
+        "side": "Long",
+        "profit": 33.07,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-10-30 00:00:00",
         "ticker": "GMAB",
         "side": "Long",
         "profit": -61.16,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-10-30 00:00:00",
+        "ticker": "ARNNY",
+        "side": "Long",
+        "profit": -41.95,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-02 00:00:00",
+        "ticker": "UUGRY",
+        "side": "Long",
+        "profit": 29.46,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-02 00:00:00",
+        "ticker": "RDEIY",
+        "side": "Long",
+        "profit": -13.69,
         "hit_sl": false
       },
       {
@@ -3456,10 +3463,10 @@
         "hit_sl": true
       },
       {
-        "date": "2026-11-02 00:00:00",
+        "date": "2026-11-03 00:00:00",
         "ticker": "UUGRY",
         "side": "Long",
-        "profit": 29.46,
+        "profit": -118.64,
         "hit_sl": false
       },
       {
@@ -3477,20 +3484,6 @@
         "hit_sl": false
       },
       {
-        "date": "2026-11-03 00:00:00",
-        "ticker": "UUGRY",
-        "side": "Long",
-        "profit": -118.64,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-04 00:00:00",
-        "ticker": "ARNNY",
-        "side": "Long",
-        "profit": -7.06,
-        "hit_sl": false
-      },
-      {
         "date": "2026-11-04 00:00:00",
         "ticker": "UUGRY",
         "side": "Long",
@@ -3499,16 +3492,9 @@
       },
       {
         "date": "2026-11-04 00:00:00",
-        "ticker": "TPG",
-        "side": "Long",
-        "profit": 160.06,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-05 00:00:00",
         "ticker": "ARNNY",
         "side": "Long",
-        "profit": -7.67,
+        "profit": -7.06,
         "hit_sl": false
       },
       {
@@ -3526,6 +3512,27 @@
         "hit_sl": false
       },
       {
+        "date": "2026-11-05 00:00:00",
+        "ticker": "ARNNY",
+        "side": "Long",
+        "profit": -7.67,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-06 00:00:00",
+        "ticker": "EDPFY",
+        "side": "Long",
+        "profit": 39.63,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-06 00:00:00",
+        "ticker": "UUGRY",
+        "side": "Long",
+        "profit": 76.08,
+        "hit_sl": false
+      },
+      {
         "date": "2026-11-06 00:00:00",
         "ticker": "ARNNY",
         "side": "Long",
@@ -3540,20 +3547,6 @@
         "hit_sl": true
       },
       {
-        "date": "2026-11-06 00:00:00",
-        "ticker": "EDPFY",
-        "side": "Long",
-        "profit": 39.63,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-09 00:00:00",
-        "ticker": "ARNNY",
-        "side": "Long",
-        "profit": 122.8,
-        "hit_sl": false
-      },
-      {
         "date": "2026-11-09 00:00:00",
         "ticker": "CHYM",
         "side": "Long",
@@ -3562,9 +3555,9 @@
       },
       {
         "date": "2026-11-09 00:00:00",
-        "ticker": "NCLTY",
+        "ticker": "ARNNY",
         "side": "Long",
-        "profit": -68.17,
+        "profit": 122.8,
         "hit_sl": false
       },
       {
@@ -3579,13 +3572,6 @@
         "ticker": "PCTY",
         "side": "Long",
         "profit": 16.7,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-10 00:00:00",
-        "ticker": "PAC",
-        "side": "Long",
-        "profit": 306.28,
         "hit_sl": false
       },
       {
@@ -3632,13 +3618,6 @@
       },
       {
         "date": "2026-11-13 00:00:00",
-        "ticker": "NPXYY",
-        "side": "Long",
-        "profit": -22.68,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-13 00:00:00",
         "ticker": "WAT",
         "side": "Long",
         "profit": -84.32,
@@ -3649,6 +3628,20 @@
         "ticker": "CDW",
         "side": "Long",
         "profit": -95.66,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-13 00:00:00",
+        "ticker": "INSM",
+        "side": "Long",
+        "profit": 248.32,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-13 00:00:00",
+        "ticker": "NPXYY",
+        "side": "Long",
+        "profit": -22.68,
         "hit_sl": false
       },
       {
@@ -3666,20 +3659,6 @@
         "hit_sl": false
       },
       {
-        "date": "2026-11-16 00:00:00",
-        "ticker": "ATI",
-        "side": "Long",
-        "profit": -350.15,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-17 00:00:00",
-        "ticker": "NPXYY",
-        "side": "Long",
-        "profit": -89.78,
-        "hit_sl": false
-      },
-      {
         "date": "2026-11-17 00:00:00",
         "ticker": "CHYM",
         "side": "Long",
@@ -3694,6 +3673,20 @@
         "hit_sl": false
       },
       {
+        "date": "2026-11-17 00:00:00",
+        "ticker": "INSM",
+        "side": "Long",
+        "profit": -78.14,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-11-17 00:00:00",
+        "ticker": "NPXYY",
+        "side": "Long",
+        "profit": -89.78,
+        "hit_sl": false
+      },
+      {
         "date": "2026-11-18 00:00:00",
         "ticker": "CHYM",
         "side": "Long",
@@ -3705,13 +3698,6 @@
         "ticker": "NCLTY",
         "side": "Long",
         "profit": 198.93,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-11-18 00:00:00",
-        "ticker": "DSEEY",
-        "side": "Long",
-        "profit": -29.09,
         "hit_sl": false
       },
       {
@@ -3772,9 +3758,9 @@
       },
       {
         "date": "2026-11-23 00:00:00",
-        "ticker": "BMRN",
+        "ticker": "TU",
         "side": "Long",
-        "profit": 359.35,
+        "profit": -252.56,
         "hit_sl": false
       },
       {
@@ -3786,16 +3772,16 @@
       },
       {
         "date": "2026-11-24 00:00:00",
-        "ticker": "EMA",
+        "ticker": "INSM",
         "side": "Long",
-        "profit": 56.2,
+        "profit": -21.72,
         "hit_sl": false
       },
       {
         "date": "2026-11-24 00:00:00",
-        "ticker": "INSM",
+        "ticker": "ASR",
         "side": "Long",
-        "profit": -21.72,
+        "profit": 41.08,
         "hit_sl": false
       },
       {
@@ -3816,7 +3802,7 @@
         "date": "2026-11-25 00:00:00",
         "ticker": "RCI",
         "side": "Long",
-        "profit": -79.56,
+        "profit": -79.65,
         "hit_sl": false
       },
       {
@@ -3884,13 +3870,6 @@
       },
       {
         "date": "2026-12-02 00:00:00",
-        "ticker": "NPXYY",
-        "side": "Long",
-        "profit": 96.78,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-12-02 00:00:00",
         "ticker": "SOTGY",
         "side": "Long",
         "profit": 212.17,
@@ -3901,6 +3880,34 @@
         "ticker": "SAIL",
         "side": "Long",
         "profit": 84.4,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-12-02 00:00:00",
+        "ticker": "SMMT",
+        "side": "Long",
+        "profit": 1463.56,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-12-02 00:00:00",
+        "ticker": "NPXYY",
+        "side": "Long",
+        "profit": 96.78,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-12-03 00:00:00",
+        "ticker": "CHYM",
+        "side": "Long",
+        "profit": 314.1,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-12-03 00:00:00",
+        "ticker": "GMAB",
+        "side": "Long",
+        "profit": 66.47,
         "hit_sl": false
       },
       {
@@ -3918,10 +3925,10 @@
         "hit_sl": false
       },
       {
-        "date": "2026-12-03 00:00:00",
+        "date": "2026-12-04 00:00:00",
         "ticker": "CHYM",
         "side": "Long",
-        "profit": 314.1,
+        "profit": -159.63,
         "hit_sl": false
       },
       {
@@ -3939,13 +3946,6 @@
         "hit_sl": false
       },
       {
-        "date": "2026-12-04 00:00:00",
-        "ticker": "CHYM",
-        "side": "Long",
-        "profit": -159.63,
-        "hit_sl": false
-      },
-      {
         "date": "2026-12-07 00:00:00",
         "ticker": "CHYM",
         "side": "Long",
@@ -3953,110 +3953,96 @@
         "hit_sl": false
       },
       {
-        "date": "2026-12-07 00:00:00",
-        "ticker": "GMAB",
+        "date": "2026-12-08 00:00:00",
+        "ticker": "CHYM",
         "side": "Long",
-        "profit": -64.48,
+        "profit": -86.94,
         "hit_sl": false
       },
       {
-        "date": "2026-12-07 00:00:00",
-        "ticker": "SAIL",
+        "date": "2026-12-08 00:00:00",
+        "ticker": "TPG",
         "side": "Long",
-        "profit": -414.68,
+        "profit": -158.12,
         "hit_sl": true
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "ticker": "PEN",
+        "side": "Long",
+        "profit": 6.68,
+        "hit_sl": false
       }
     ]
   },
   "M": {
     "equity_curve": [
       10000,
-      9356.61,
-      10001.89,
-      9899.03,
-      9656.65,
-      9055.77,
-      8841.43,
-      9209.42,
-      8912.13,
-      9388.85,
-      9776.29,
-      9229.34,
-      9314.07,
-      8795.05,
-      8710.07,
-      9574.63,
-      10117.17,
-      9365.07,
-      9517.76,
-      9326.75,
-      8808.19,
-      8182.42,
-      7616.97,
-      7104.86,
-      7134.62,
-      6634.14,
-      5548.3,
-      5862.13,
-      6184.69,
-      6140.74,
-      5696.4,
-      5415.11,
-      4840.45,
-      5218.82,
-      5562.83,
-      6186.06,
-      6127.37,
-      5852.41,
-      6782.76,
-      16312.24,
-      14799.77,
-      15597.11,
-      15269.41,
-      15711.24,
-      15381.39,
-      13981.58,
-      14015.14,
-      14163.46,
-      14318.96,
-      13988.21,
-      13908.93,
-      13105.18,
-      13743.56,
-      15098.64,
-      15297.66,
-      15582.98,
-      19347.75,
-      20850.08,
-      22689.11,
-      21693.44,
-      21266.09
+      10645.28,
+      10542.42,
+      10300.04,
+      9699.15,
+      9484.81,
+      9852.81,
+      9555.52,
+      10032.24,
+      10419.68,
+      9872.73,
+      9957.45,
+      9438.43,
+      9353.46,
+      10218.02,
+      10760.56,
+      10008.45,
+      10161.15,
+      9970.13,
+      9451.58,
+      8825.81,
+      8260.35,
+      7748.25,
+      7778.01,
+      7277.53,
+      6191.68,
+      6505.51,
+      6828.08,
+      6784.13,
+      6339.78,
+      6058.49,
+      5483.83,
+      5862.21,
+      6206.21,
+      6829.44,
+      6770.75,
+      6495.8,
+      7426.15,
+      16955.63,
+      15443.15,
+      16240.5,
+      15912.8,
+      16354.63,
+      16024.77,
+      14624.97,
+      14658.53,
+      14806.84,
+      14962.34,
+      14631.59,
+      14552.31,
+      13748.57,
+      14385.02,
+      15740.09,
+      15939.11,
+      16224.43,
+      19989.2,
+      21491.53,
+      23330.57,
+      22334.89,
+      21907.54,
+      23328.17
     ],
     "num_trades": 180,
-    "total_profit": 11266.09,
-    "max_drawdown": 52.16,
+    "total_profit": 13328.17,
+    "max_drawdown": 49.04,
     "trades": [
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "HPQ",
-        "side": "Long",
-        "profit": -245.55,
-        "hit_sl": true
-      },
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "NTAP",
-        "side": "Long",
-        "profit": -295.1,
-        "hit_sl": false
-      },
-      {
-        "date": "2026-09-14 00:00:00",
-        "ticker": "ON",
-        "side": "Long",
-        "profit": -102.74,
-        "hit_sl": false
-      },
       {
         "date": "2026-09-15 00:00:00",
         "ticker": "RBRK",
@@ -5123,9 +5109,9 @@
       },
       {
         "date": "2026-11-24 00:00:00",
-        "ticker": "ASND",
+        "ticker": "RSHGY",
         "side": "Long",
-        "profit": 315.83,
+        "profit": 313.9,
         "hit_sl": false
       },
       {
@@ -5294,6 +5280,27 @@
         "ticker": "DUOL",
         "side": "Long",
         "profit": -107.6,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "ticker": "FRHC",
+        "side": "Long",
+        "profit": 1971.4,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "ticker": "CELH",
+        "side": "Long",
+        "profit": -105.97,
+        "hit_sl": false
+      },
+      {
+        "date": "2026-12-08 00:00:00",
+        "ticker": "COHR",
+        "side": "Long",
+        "profit": -444.8,
         "hit_sl": false
       }
     ]
